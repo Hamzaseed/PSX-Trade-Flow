@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "PSX Trade Flow",
+      "hasCanvas": false,
+      "bodyTextLen": 51011,
+      "bodyTextHash": "98f705bb35b3e949fac32056852e252c0f63dfe67f54242561cd196ca0ea0dff",
+      "bodyTextPrefix": "KSE Indices KSE-100 177,094.88 (−486.60 ▼ −0.27%) High: 177,930.",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "PSX Trade Flow",
+      "hasCanvas": false,
+      "bodyTextLen": 33220,
+      "bodyTextHash": "0370b7c1bfffb1b625dae4ff07fa41ede770f77f2b082310710efdb96a70f901",
+      "bodyTextPrefix": "KSE-100 −0.27% 177,095 −486.60 KSE-30 −0.22% 51,743 −115.35 KMI-",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND NOTE: no custom public/og.jpg — the platform will serve the og.grok.me placeholder. Custom cards are the default for games of every kind (DOM board/word games included), whimsical apps, creative tools, and brand-forward pages — only plain utilities (converters, CRUD trackers, admin dashboards) keep the placeholder. If this app is not a plain utility, finish the brand-asset pass per /workspace/.grok/skills/og/SKILL.md."
+  ],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

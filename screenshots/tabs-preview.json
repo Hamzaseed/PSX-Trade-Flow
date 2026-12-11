@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "PSX Swing Scanner",
+      "hasCanvas": false,
+      "bodyTextLen": 346,
+      "bodyTextHash": "a369e3759f611b6ace19496a63838effab4cc711e8dc095e304381ad16b56dcb",
+      "bodyTextPrefix": "PSX PAKISTAN STOCK EXCHANGE PSX SWING SCANNER Wednesday, 11 Nov ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/tabs-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "PSX Swing Scanner",
+      "hasCanvas": false,
+      "bodyTextLen": 43966,
+      "bodyTextHash": "cb01ed493a27097478f8ae1acf383bd51f5ce54b13c87b7ca8e8c89cced0c27a",
+      "bodyTextPrefix": "PSX PAKISTAN STOCK EXCHANGE PSX SWING SCANNER Wednesday, 11 Nov ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/tabs-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND NOTE: no custom public/og.jpg — the platform will serve the og.grok.me placeholder. Custom cards are the default for games of every kind (DOM board/word games included), whimsical apps, creative tools, and brand-forward pages — only plain utilities (converters, CRUD trackers, admin dashboards) keep the placeholder. If this app is not a plain utility, finish the brand-asset pass per /workspace/.grok/skills/og/SKILL.md."
+  ],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/tabs-preview.json"
+}

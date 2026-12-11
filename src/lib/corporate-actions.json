@@ -1,0 +1,44 @@
+[
+  {
+    "symbol": "SYS",
+    "exDate": "2025-06-02",
+    "ratio": 5,
+    "type": "split",
+    "source": "PSX letter 2 Jun 2025: face Rs 10 subdivided into five shares of Rs 2 (5-for-1). Books closed 31 May 2025. First ex print 2025-06-02 open 108.82 equals the prior close 544.10 divided by 5."
+  },
+  {
+    "symbol": "SYS",
+    "exDate": "2022-03-31",
+    "ratio": 2,
+    "type": "bonus",
+    "source": "FY2022 directors' report: 2021 bonus was 100% (one new share per share held, factor 2) and the 2021 cash dividend was Rs 5. Raw 2022-03-31 low is 356.36, exactly (prior close 717.72 minus 5) / 2. Open 380 is 5.9% above the share-only theoretical 358.86, so the 1% open rule does not match; the low does. Cash is not removed. A 30% bonus (factor 1.30, theoretical about 552) does not fit this print."
+  },
+  {
+    "symbol": "LUCK",
+    "exDate": "2025-04-28",
+    "ratio": 5,
+    "type": "split",
+    "source": "PSX letter 28 Apr 2025 and the 21 Feb 2025 board notice: 5 shares for each 1 held, face Rs 10 to Rs 2. Shares credited 24 Apr 2025. First ex print 2025-04-28."
+  },
+  {
+    "symbol": "UBL",
+    "exDate": "2025-06-23",
+    "ratio": 2,
+    "type": "split",
+    "source": "PSX notice effective 23 Jun 2025: face Rs 10 to Rs 5, share count doubles, opening price is half the 20 Jun close."
+  },
+  {
+    "symbol": "MARI",
+    "exDate": "2024-09-16",
+    "ratio": 9,
+    "type": "bonus",
+    "source": "Company letter 30 Sep 2024: 800% bonus, eight new shares for each one held, so the price factor is 9. The unadjusted gap prints on 2024-09-16."
+  },
+  {
+    "symbol": "MEBL",
+    "exDate": "2021-09-09",
+    "ratio": 1.15,
+    "type": "bonus",
+    "source": "PSX book-closure notice 1 Sep 2021: 15 bonus shares per 100 (factor 1.15) plus a Rs 1.50 cash dividend. Only the share ratio is applied. Cash is a real distribution and is left in the price. Observed open factor 1.146 versus 1.15."
+  }
+]
